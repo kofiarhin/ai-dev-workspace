@@ -8,6 +8,7 @@ Per-file extraction and generation guide for `/setup-workspace`. Read the comple
 - `Implemented` — confirmed by repository evidence
 - `Verified` — confirmed by checks actually inspected
 - `Unresolved` — absent, ambiguous, or contradictory
+- `Historical` — superseded context retained for traceability
 
 ## Standard files
 
